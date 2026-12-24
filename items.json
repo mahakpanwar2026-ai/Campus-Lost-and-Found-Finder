@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "name": "Black Wallet",
+        "category": "Personal Belongings",
+        "description": "Black leather wallet",
+        "location": "Library",
+        "status": "lost",
+        "date": "2026-12-25",
+        "recovered": false
+    }
+]
